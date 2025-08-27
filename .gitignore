@@ -1,0 +1,10 @@
+.vscode
+.ghci
+.ghcid
+dist-newstyle
+Main
+*.exe
+*.dll
+*.so
+*.hi
+*.o
